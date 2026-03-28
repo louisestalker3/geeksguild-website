@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 44" fill="none">
+  <defs>
+    <linearGradient id="gg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4f46e5"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Hexagon badge icon (40x44) -->
+  <path d="M20 1L38.66 11V33L20 43L1.34 33V11L20 1Z" fill="url(#gg-grad)"/>
+
+  <!-- Double-G monogram in white -->
+  <!-- Left G -->
+  <text x="7.5" y="28.5" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="16" fill="white" letter-spacing="-1">GG</text>
+
+  <!-- Wordmark: GEEKS GUILD -->
+  <!-- GEEKS -->
+  <text x="50" y="19" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-weight="700" font-size="13.5" fill="#0f172a" letter-spacing="2">GEEKS</text>
+  <!-- GUILD -->
+  <text x="50" y="35" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-weight="400" font-size="13.5" fill="#0f172a" letter-spacing="2">GUILD</text>
+</svg>
